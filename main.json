@@ -1,8 +1,0 @@
-{
-  "target": "main",
-  "version": "1.0",
-  "changelog": "## Welcome to Flint\n\n\n- **Features**\n  - **FFlags** — Memory-based modification.\n  - **Cache Editing** — Supports all asset formats\n  - **Configs** — Resolves asset ID replacements without requiring the Roblox client to preload the cache.\n  - **Translations** — Replaces loaded translations, including all in-game text.",
-  "download_url": "https://github.com/xhw9ontop/flint-public/releases/download/main-v1.0/flint.exe",
-  "checksum": "9a02b459b3bbf4aba4aeb4a06a73db5cccdcbedcf9d7dff9dc75beff0fe46642",
-  "signature": "_U4fcojiuQBgD9Fr-lSiKZz0V9Q4sEY_PIUPzuUOIOgFx8xT0iBwOeG5fE6bYUl9XGo3EQK8BA3vEvYyjxEuCw"
-}
